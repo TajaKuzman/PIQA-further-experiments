@@ -1,0 +1,170 @@
+[
+  {
+    "Model": "google/gemini-2.5-flash",
+    "Test Dataset": "sl-cer",
+    "Setup": "classification",
+    "Accuracy": 0.75,
+    "Speed (s)": 49.55731415748596,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.75
+      }
+    }
+  },
+  {
+    "Model": "google/gemini-2.5-pro",
+    "Test Dataset": "sl-cer",
+    "Setup": "classification",
+    "Accuracy": 0.88,
+    "Speed (s)": 1106.4285461902618,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.88
+      }
+    }
+  },
+  {
+    "Model": "google/gemini-3-flash-preview",
+    "Test Dataset": "sl-cer",
+    "Setup": "classification",
+    "Accuracy": 0.86,
+    "Speed (s)": 882.2781791687012,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.86
+      }
+    }
+  },
+  {
+    "Model": "google/gemini-3-flash-preview",
+    "Test Dataset": "sl-cer",
+    "Setup": "reasoning(initial)",
+    "Accuracy": 0.92,
+    "Speed (s)": 0,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.92
+      }
+    }
+  },
+  {
+    "Model": "google/gemini-2.5-flash",
+    "Test Dataset": "sl-cer",
+    "Setup": "reasoning(initial)",
+    "Accuracy": 0.77,
+    "Speed (s)": 0,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.77
+      }
+    }
+  },
+  {
+    "Model": "google/gemini-2.5-pro",
+    "Test Dataset": "sl-cer",
+    "Setup": "reasoning(initial)",
+    "Accuracy": 0.95,
+    "Speed (s)": 0,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.95
+      }
+    }
+  },
+  {
+    "Model": "google/gemini-2.5-flash",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "Accuracy": 0.98,
+    "Speed (s)": 200.41517567634583,
+    "Language-Specific Scores": {
+      "sl (from sl-cer)": {
+        "Accuracy": 0.98
+      }
+    }
+  },
+  {
+    "Model": "google/gemini-2.5-flash",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "classification",
+    "Accuracy": 0.98,
+    "Speed (s)": 50.209664821624756,
+    "Language-Specific Scores": {
+      "sl (from sl-cer)": {
+        "Accuracy": 0.98
+      }
+    }
+  },
+  {
+    "Model": "google/gemini-2.5-flash",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "Accuracy": 0.79,
+    "Speed (s)": 84.90921688079834,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.79
+      }
+    }
+  },
+  {
+    "Model": "google/gemini-2.5-pro",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "classification",
+    "Accuracy": 0.99,
+    "Speed (s)": 959.9359200000763,
+    "Language-Specific Scores": {
+      "sl (from sl-cer)": {
+        "Accuracy": 0.99
+      }
+    }
+  },
+  {
+    "Model": "google/gemini-2.5-flash-prompt2",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "Accuracy": 0.8,
+    "Speed (s)": 79.23329901695251,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.8
+      }
+    }
+  },
+  {
+    "Model": "google/gemini-2.5-flash-prompt2",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "Accuracy": 0.98,
+    "Speed (s)": 76.23159432411194,
+    "Language-Specific Scores": {
+      "sl (from sl-cer)": {
+        "Accuracy": 0.98
+      }
+    }
+  },
+  {
+    "Model": "google/gemini-2.5-flash-prompt2",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "Accuracy": 0.8,
+    "Speed (s)": 79.23329901695251,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.8
+      }
+    }
+  },
+  {
+    "Model": "google/gemini-2.5-flash-prompt2",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "Accuracy": 0.98,
+    "Speed (s)": 76.23159432411194,
+    "Language-Specific Scores": {
+      "sl (from sl-cer)": {
+        "Accuracy": 0.98
+      }
+    }
+  }
+]

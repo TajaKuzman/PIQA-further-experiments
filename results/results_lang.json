@@ -1,0 +1,8 @@
+{"Model":"Gemini 2.5 Flash-classification","Cerkno Dialect":0.75,"Slovenian (from sl-cer)":0.98}
+{"Model":"Gemini 2.5 Pro-classification","Cerkno Dialect":0.88,"Slovenian (from sl-cer)":0.99}
+{"Model":"Gemini 3 Flash Preview-classification","Cerkno Dialect":0.86,"Slovenian (from sl-cer)":null}
+{"Model":"Gemini 3 Flash Preview-reasoning(initial)","Cerkno Dialect":0.92,"Slovenian (from sl-cer)":null}
+{"Model":"Gemini 2.5 Flash-reasoning(initial)","Cerkno Dialect":0.77,"Slovenian (from sl-cer)":null}
+{"Model":"Gemini 2.5 Pro-reasoning(initial)","Cerkno Dialect":0.95,"Slovenian (from sl-cer)":null}
+{"Model":"Gemini 2.5 Flash-transl_to_class","Cerkno Dialect":0.79,"Slovenian (from sl-cer)":0.98}
+{"Model":"Gemini 2.5 Flash-2-transl_to_class","Cerkno Dialect":0.8,"Slovenian (from sl-cer)":0.98}
