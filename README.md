@@ -26,7 +26,6 @@ The experiments include the following tasks to be performed by an LLM in a zero-
 - Comparison of different setups (inputted to the LLMs through prompts):
   - Classification only
   - 2-step task: Translation → Classification
-  - 2-step task: Classification → Translation
 
 Reference experiment - baseline for comparison with dialectal results:
 - Identical experimental setup applied to a standard (non-dialectal) version of the dataset
@@ -52,10 +51,12 @@ Reference experiment - baseline for comparison with dialectal results:
 
 Use the conda environment `emma_main`
 
-We access the Gemini models through the [OpenRouter](https://openrouter.ai/) platform which provides a single API to access various closed-source models, including those from Google, Anthropic, Claude etc.
+We access the Gemini models through the [OpenRouter](https://openrouter.ai/) platform which provides a single API to access various closed-source models, including those from Google, Anthropic, Claude etc. We access the GPT models through the OpenAI API.
 
 We evaluate the following models:
 - [`google/gemini-2.5-flash`](https://openrouter.ai/google/gemini-2.5-flash)
 - [`google/gemini-3-flash-preview`](https://openrouter.ai/google/gemini-3-flash-preview)
 - [`google/gemini-2.5-pro`](https://openrouter.ai/google/gemini-2.5-pro)
-
+- GPT-4o ("gpt-4o-2024-08-06"),
+- GPT-3.5-Turbo ("gpt-3.5-turbo-0125"),
+- GPT-5 ("gpt-5-2025-08-07")

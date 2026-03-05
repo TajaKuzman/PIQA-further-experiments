@@ -1,0 +1,86 @@
+[
+  {
+    "Model": "gpt-4o-2024-08-06",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "COMET_system_score": 0.6295317512005567
+  },
+  {
+    "Model": "google/gemini-2.5-flash",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "COMET_system_score": 0.8530821451544761
+  },
+  {
+    "Model": "google/gemini-2.5-pro",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "COMET_system_score": 0.8634193414449691
+  },
+  {
+    "Model": "google/gemini-2.5-flash-prompt2",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "COMET_system_score": 0.6274094168841838
+  },
+  {
+    "Model": "google/gemini-2.5-flash",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "COMET_system_score": 0.6228211265802384
+  },
+  {
+    "Model": "google/gemini-3-flash-preview",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "COMET_system_score": 0.7016022726893425
+  },
+  {
+    "Model": "gpt-5-2025-08-07",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "COMET_system_score": 0.856873117685318
+  },
+  {
+    "Model": "google/gemini-3-flash-preview",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "COMET_system_score": 0.8616118475794792
+  },
+  {
+    "Model": "google/gemini-2.5-pro",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "COMET_system_score": 0.6796703417599201
+  },
+  {
+    "Model": "gpt-4o-2024-08-06",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "COMET_system_score": 0.8551686522364617
+  },
+  {
+    "Model": "gpt-3.5-turbo-0125",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "COMET_system_score": 0.4577380208671093
+  },
+  {
+    "Model": "gpt-5-2025-08-07",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "COMET_system_score": 0.6789341032505035
+  },
+  {
+    "Model": "google/gemini-2.5-flash-prompt2",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "COMET_system_score": 0.8489440929889679
+  },
+  {
+    "Model": "gpt-3.5-turbo-0125",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "COMET_system_score": 0.8310147482156753
+  }
+]

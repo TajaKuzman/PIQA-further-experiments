@@ -166,5 +166,245 @@
         "Accuracy": 0.98
       }
     }
+  },
+  {
+    "Model": "gpt-4o-2024-08-06",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "Accuracy": 0.67,
+    "Speed (s)": 187.39251565933228,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.67
+      }
+    }
+  },
+  {
+    "Model": "gpt-3.5-turbo-0125",
+    "Test Dataset": "sl-cer",
+    "Setup": "classification",
+    "Accuracy": 0.55,
+    "Speed (s)": 70.14651894569397,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.55
+      }
+    }
+  },
+  {
+    "Model": "gpt-4o-2024-08-06",
+    "Test Dataset": "sl-cer",
+    "Setup": "classification",
+    "Accuracy": 0.68,
+    "Speed (s)": 81.16050601005554,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.68
+      }
+    }
+  },
+  {
+    "Model": "gpt-3.5-turbo-0125",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "Accuracy": 0.5,
+    "Speed (s)": 110.51997876167297,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.5
+      }
+    }
+  },
+  {
+    "Model": "gpt-3.5-turbo-0125",
+    "Test Dataset": "sl-cer",
+    "Setup": "reasoning(initial)",
+    "Accuracy": 0.5,
+    "Speed (s)": 0,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.5
+      }
+    }
+  },
+  {
+    "Model": "gpt-4o-2024-08-06",
+    "Test Dataset": "sl-cer",
+    "Setup": "reasoning(initial)",
+    "Accuracy": 0.78,
+    "Speed (s)": 0,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.78
+      }
+    }
+  },
+  {
+    "Model": "gpt-5-2025-08-07",
+    "Test Dataset": "sl-cer",
+    "Setup": "reasoning(initial)",
+    "Accuracy": 0.88,
+    "Speed (s)": 0,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.88
+      }
+    }
+  },
+  {
+    "Model": "gpt-5-2025-08-07",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "Accuracy": 0.92,
+    "Speed (s)": 3074.7437477111816,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.92
+      }
+    }
+  },
+  {
+    "Model": "gpt-5-2025-08-07",
+    "Test Dataset": "sl-cer",
+    "Setup": "classification",
+    "Accuracy": 0.83,
+    "Speed (s)": 1675.3785562515259,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.83
+      }
+    }
+  },
+  {
+    "Model": "gpt-3.5-turbo-0125",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "classification",
+    "Accuracy": 0.87,
+    "Speed (s)": 76.79251837730408,
+    "Language-Specific Scores": {
+      "sl (from sl-cer)": {
+        "Accuracy": 0.87
+      }
+    }
+  },
+  {
+    "Model": "gpt-4o-2024-08-06",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "classification",
+    "Accuracy": 0.98,
+    "Speed (s)": 69.44481110572815,
+    "Language-Specific Scores": {
+      "sl (from sl-cer)": {
+        "Accuracy": 0.98
+      }
+    }
+  },
+  {
+    "Model": "gpt-4o-2024-08-06",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "Accuracy": 0.98,
+    "Speed (s)": 154.39266443252563,
+    "Language-Specific Scores": {
+      "sl (from sl-cer)": {
+        "Accuracy": 0.98
+      }
+    }
+  },
+  {
+    "Model": "gpt-3.5-turbo-0125",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "Accuracy": 0.76,
+    "Speed (s)": 109.5566017627716,
+    "Language-Specific Scores": {
+      "sl (from sl-cer)": {
+        "Accuracy": 0.76
+      }
+    }
+  },
+  {
+    "Model": "google/gemini-2.5-pro",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "Accuracy": 1.0,
+    "Speed (s)": 1489.4914557933807,
+    "Language-Specific Scores": {
+      "sl (from sl-cer)": {
+        "Accuracy": 1.0
+      }
+    }
+  },
+  {
+    "Model": "google/gemini-3-flash-preview",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "classification",
+    "Accuracy": 1.0,
+    "Speed (s)": 128.67044830322266,
+    "Language-Specific Scores": {
+      "sl (from sl-cer)": {
+        "Accuracy": 1.0
+      }
+    }
+  },
+  {
+    "Model": "gpt-5-2025-08-07",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "classification",
+    "Accuracy": 0.99,
+    "Speed (s)": 607.8578889369965,
+    "Language-Specific Scores": {
+      "sl (from sl-cer)": {
+        "Accuracy": 0.99
+      }
+    }
+  },
+  {
+    "Model": "gpt-5-2025-08-07",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "Accuracy": 1.0,
+    "Speed (s)": 1158.1371965408325,
+    "Language-Specific Scores": {
+      "sl (from sl-cer)": {
+        "Accuracy": 1.0
+      }
+    }
+  },
+  {
+    "Model": "google/gemini-3-flash-preview",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "Accuracy": 1.0,
+    "Speed (s)": 149.01397728919983,
+    "Language-Specific Scores": {
+      "sl (from sl-cer)": {
+        "Accuracy": 1.0
+      }
+    }
+  },
+  {
+    "Model": "google/gemini-3-flash-preview",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "Accuracy": 0.93,
+    "Speed (s)": 165.494726896286,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.93
+      }
+    }
+  },
+  {
+    "Model": "google/gemini-2.5-pro",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "Accuracy": 0.95,
+    "Speed (s)": 1174.2466232776642,
+    "Language-Specific Scores": {
+      "sl-cer": {
+        "Accuracy": 0.95
+      }
+    }
   }
 ]
