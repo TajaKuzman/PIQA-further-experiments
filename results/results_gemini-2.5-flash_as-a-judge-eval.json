@@ -1,0 +1,86 @@
+[
+  {
+    "Model": "gpt-4o-2024-08-06",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "google/gemini-2.5-flash_score": 0.26
+  },
+  {
+    "Model": "google/gemini-2.5-flash",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "google/gemini-2.5-flash_score": 0.52
+  },
+  {
+    "Model": "google/gemini-2.5-pro",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "google/gemini-2.5-flash_score": 0.54
+  },
+  {
+    "Model": "google/gemini-2.5-flash-prompt2",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "google/gemini-2.5-flash_score": 0.2
+  },
+  {
+    "Model": "google/gemini-2.5-flash",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "google/gemini-2.5-flash_score": 0.24
+  },
+  {
+    "Model": "google/gemini-3-flash-preview",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "google/gemini-2.5-flash_score": 0.45
+  },
+  {
+    "Model": "gpt-5-2025-08-07",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "google/gemini-2.5-flash_score": 0.49
+  },
+  {
+    "Model": "google/gemini-3-flash-preview",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "google/gemini-2.5-flash_score": 0.5
+  },
+  {
+    "Model": "google/gemini-2.5-pro",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "google/gemini-2.5-flash_score": 0.24
+  },
+  {
+    "Model": "gpt-4o-2024-08-06",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "google/gemini-2.5-flash_score": 0.49
+  },
+  {
+    "Model": "gpt-3.5-turbo-0125",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "google/gemini-2.5-flash_score": 0.05
+  },
+  {
+    "Model": "gpt-5-2025-08-07",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "google/gemini-2.5-flash_score": 0.25
+  },
+  {
+    "Model": "google/gemini-2.5-flash-prompt2",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "google/gemini-2.5-flash_score": 0.52
+  },
+  {
+    "Model": "gpt-3.5-turbo-0125",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "google/gemini-2.5-flash_score": 0.49
+  }
+]

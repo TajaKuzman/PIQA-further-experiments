@@ -46,6 +46,23 @@ Reference experiment - baseline for comparison with dialectal results:
 ## Results
 
 ![](piqa-results-heatmap.png)
+![](model_performance_comparison_sl-cer.png)
+![](model_performance_comparison_sl-cer-translated-to-slovenian.png)
+
+| Model                         | Test Dataset     | Setup           |   Accuracy |   Speed (s) |   COMET_system_score |   google/gemini-2.5-flash_score |   gpt-4o-2024-08-06_score |
+|:------------------------------|:-----------------|:----------------|-----------:|------------:|---------------------:|--------------------------------:|--------------------------:|
+| google/gemini-2.5-pro         | sl-cer           | transl_to_class |       0.95 |     1174.25 |                 0.68 |                            0.24 |                      0.26 |
+| google/gemini-3-flash-preview | sl-cer           | transl_to_class |       0.93 |      165.49 |                 0.7  |                            0.45 |                      0.39 |
+| gpt-5-2025-08-07              | sl-cer           | transl_to_class |       0.92 |     3074.74 |                 0.68 |                            0.25 |                      0.26 |
+| google/gemini-2.5-flash       | sl-cer           | transl_to_class |       0.79 |       84.91 |                 0.62 |                            0.24 |                      0.19 |
+| gpt-4o-2024-08-06             | sl-cer           | transl_to_class |       0.67 |      187.39 |                 0.63 |                            0.26 |                      0.17 |
+| gpt-3.5-turbo-0125            | sl-cer           | transl_to_class |       0.5  |      110.52 |                 0.46 |                            0.05 |                      0.04 |
+| google/gemini-2.5-pro         | sl (from sl-cer) | transl_to_class |       1    |     1489.49 |                 0.86 |                            0.54 |                      0.38 |
+| gpt-5-2025-08-07              | sl (from sl-cer) | transl_to_class |       1    |     1158.14 |                 0.86 |                            0.49 |                      0.38 |
+| google/gemini-3-flash-preview | sl (from sl-cer) | transl_to_class |       1    |      149.01 |                 0.86 |                            0.5  |                      0.44 |
+| gpt-4o-2024-08-06             | sl (from sl-cer) | transl_to_class |       0.98 |      154.39 |                 0.86 |                            0.49 |                      0.47 |
+| google/gemini-2.5-flash       | sl (from sl-cer) | transl_to_class |       0.98 |      200.42 |                 0.85 |                            0.52 |                      0.41 |
+| gpt-3.5-turbo-0125            | sl (from sl-cer) | transl_to_class |       0.76 |      109.56 |                 0.83 |                            0.49 |                      0.38 |
 
 ## Implementation Details
 

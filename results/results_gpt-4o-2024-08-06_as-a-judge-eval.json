@@ -1,0 +1,86 @@
+[
+  {
+    "Model": "gpt-4o-2024-08-06",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "gpt-4o-2024-08-06_score": 0.17
+  },
+  {
+    "Model": "google/gemini-2.5-flash",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "gpt-4o-2024-08-06_score": 0.41
+  },
+  {
+    "Model": "google/gemini-2.5-pro",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "gpt-4o-2024-08-06_score": 0.38
+  },
+  {
+    "Model": "google/gemini-2.5-flash-prompt2",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "gpt-4o-2024-08-06_score": 0.2
+  },
+  {
+    "Model": "google/gemini-2.5-flash",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "gpt-4o-2024-08-06_score": 0.19
+  },
+  {
+    "Model": "google/gemini-3-flash-preview",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "gpt-4o-2024-08-06_score": 0.39
+  },
+  {
+    "Model": "gpt-5-2025-08-07",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "gpt-4o-2024-08-06_score": 0.38
+  },
+  {
+    "Model": "google/gemini-3-flash-preview",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "gpt-4o-2024-08-06_score": 0.44
+  },
+  {
+    "Model": "google/gemini-2.5-pro",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "gpt-4o-2024-08-06_score": 0.26
+  },
+  {
+    "Model": "gpt-4o-2024-08-06",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "gpt-4o-2024-08-06_score": 0.47
+  },
+  {
+    "Model": "gpt-3.5-turbo-0125",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "gpt-4o-2024-08-06_score": 0.04
+  },
+  {
+    "Model": "gpt-5-2025-08-07",
+    "Test Dataset": "sl-cer",
+    "Setup": "transl_to_class",
+    "gpt-4o-2024-08-06_score": 0.26
+  },
+  {
+    "Model": "google/gemini-2.5-flash-prompt2",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "gpt-4o-2024-08-06_score": 0.41
+  },
+  {
+    "Model": "gpt-3.5-turbo-0125",
+    "Test Dataset": "sl (from sl-cer)",
+    "Setup": "transl_to_class",
+    "gpt-4o-2024-08-06_score": 0.38
+  }
+]
